@@ -163,6 +163,29 @@ npx skillkit install coreyhaines31/marketingskills --skill page-cro copywriting
 npx skillkit install coreyhaines31/marketingskills --list
 ```
 
+### Option 7: Antigravity
+
+Install into any project for use with [Antigravity](https://github.com/AntimatterAI/antigravity) (Google DeepMind's AI coding assistant):
+
+```bash
+# Install all skills
+./scripts/antigravity-install.sh /path/to/your/project
+
+# Install by category (cro, seo, content, paid, measurement, growth, strategy, sales)
+./scripts/antigravity-install.sh /path/to/your/project --category cro
+
+# Install specific skills
+./scripts/antigravity-install.sh /path/to/your/project --skills page-cro,copywriting
+
+# Include tools registry and integration guides
+./scripts/antigravity-install.sh /path/to/your/project --with-tools
+
+# List all available skills
+./scripts/antigravity-install.sh --list
+```
+
+See the full [Antigravity User Guide](docs/antigravity-guide.md) for details.
+
 ## Upgrading from v1.0
 
 Skills now use `.agents/` instead of `.claude/` for the product marketing context file. Move your existing context file:

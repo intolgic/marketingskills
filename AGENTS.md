@@ -252,3 +252,16 @@ Recent commits: !`git log --oneline -5 2>/dev/null`
 ```
 
 **Why this is Claude Code-only**: Other agents that load skills will see the literal `` !`command` `` string rather than executing it, which would appear as garbled instructions. Keep cross-agent skill files free of this syntax.
+
+## Antigravity Native Support
+
+When using Antigravity in this repository, skills are available natively via the index below. The index lists all 36 skills with trigger phrases. When your request matches a skill, read the full file from `dist/antigravity/skills/<name>.md`. Reference docs are in `dist/antigravity/references/<name>/`. See `docs/antigravity-guide.md` for the full guide.
+
+To install these skills into another project for Antigravity use:
+```bash
+./scripts/antigravity-install.sh /path/to/project
+```
+
+# >>> marketingskills
+@./dist/antigravity/index.md
+# <<< marketingskills
